@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-11T00:19:44.172589Z",
+  "checked_at": "2026-12-12T00:36:34.952776Z",
   "source": "https://www.freelancer.com/api/projects/0.1/projects/active/",
   "queries": [
     "Etsy",
@@ -13,6 +13,28 @@
     "video editing"
   ],
   "projects": [
+    {
+      "id": 40861210,
+      "title": "Transfer 500 Products to Etsy",
+      "summary": "I need 500 products copied from an existing online store and published as complete Etsy listings. Each listing should include everything available from the source, including product details, photos, prices, stock levels, tags, variations, and shipping details. Rather than copying",
+      "posted_at": "2026-12-11T07:24:19Z",
+      "url": "https://www.freelancer.com/projects/40861210",
+      "source": "Freelancer",
+      "matches": [
+        "Etsy"
+      ]
+    },
+    {
+      "id": 40860911,
+      "title": "Copy 500 Products to Etsy",
+      "summary": "I need 500+ products copied from online store to Etsy. Each Etsy listing must include all product details, including variations and stock, while keeping all prices exactly the same. Please ensure product titles, descriptions, photos, categories, attributes, variations, inventory ",
+      "posted_at": "2026-12-11T03:28:29Z",
+      "url": "https://www.freelancer.com/projects/40860911",
+      "source": "Freelancer",
+      "matches": [
+        "Etsy"
+      ]
+    },
     {
       "id": 40859946,
       "title": "Boost Etsy Shop Views and Sales",
@@ -80,47 +102,810 @@
       ]
     },
     {
-      "id": 40850764,
-      "title": "Rank Etsy Listings for Competitive Keywords",
-      "summary": "Hello, I am looking for an experienced and results-driven Etsy SEO and Ranking Specialist to help rank my specific Etsy listing(s) at the top of the first page for high-competition, high-volume keywords. What I am looking for: Proven experience in ranking Etsy listings on Page 1 ",
-      "posted_at": "2026-12-04T19:09:26Z",
-      "url": "https://www.freelancer.com/projects/40850764",
+      "id": 40862322,
+      "title": "Fast-Paced Celebrity Video Editor",
+      "summary": "I need an editor who can start today, ideally for a long-term working relationship. I will provide a finished voice-over for each video, and you will create engaging videos using relevant footage found online, mostly featuring singers and famous people. The edits should have a fa",
+      "posted_at": "2026-12-12T00:12:46Z",
+      "url": "https://www.freelancer.com/projects/40862322",
       "source": "Freelancer",
       "matches": [
-        "Etsy"
+        "video editing"
       ]
     },
     {
-      "id": 40849423,
-      "title": "Strategi Pemasaran Produk Digital",
-      "summary": "Saya bertekad meraih pendapatan rata-rata Rp1 juta per hari dengan menjual produk digital secara online. Fokus saya adalah file siap pakai—spreadsheet, planner, dan bahan belajar—yang langsung dapat diunduh pembeli tanpa stok fisik. Saya membutuhkan bantuan untuk: • Riset pasar s",
-      "posted_at": "2026-12-04T01:27:13Z",
-      "url": "https://www.freelancer.com/projects/40849423",
-      "source": "Freelancer",
-      "matches": [
-        "Etsy"
-      ]
-    },
-    {
-      "id": 40860694,
-      "title": "Product Image Quality Reviewer",
-      "summary": "Title: AI Product Image Checker – Approve/Decline via Telegram (Easy, Remote) Description: I need a careful person to review AI-generated product images in a private Telegram group. No design skills needed — just a sharp eye. HOW IT WORKS • You join my Telegram group. A bot sends",
-      "posted_at": "2026-12-11T00:06:03Z",
-      "url": "https://www.freelancer.com/projects/40860694",
-      "source": "Freelancer",
-      "matches": [
-        "product photography"
-      ]
-    },
-    {
-      "id": 40860684,
-      "title": "Build Online Romance Companion Platform",
-      "summary": "I need an online rental boyfriend service centered on providing romance. The platform should create a welcoming, easy-to-use experience where users can connect with a virtual boyfriend for romantic interaction. Please develop the core user flow and interface needed to support thi",
-      "posted_at": "2026-12-11T00:01:57Z",
-      "url": "https://www.freelancer.com/projects/40860684",
+      "id": 40862317,
+      "title": "Vintage Joker Vinyl Shop Logo",
+      "summary": "I need a distinctive logo for my music shop, Jokers Vinyl Shop. The design should have a Vintage record-store look and feature a Joker playing card as the main image. It should feel authentic to vinyl culture while remaining clear, memorable, and suitable for shop signage, social",
+      "posted_at": "2026-12-12T00:00:44Z",
+      "url": "https://www.freelancer.com/projects/40862317",
       "source": "Freelancer",
       "matches": [
         "web design"
+      ]
+    },
+    {
+      "id": 40862314,
+      "title": "Vendedores Digitales Remotos por Comisión",
+      "summary": "Buscamos Vendedores Digitales (100 % Remoto) para comercializar diferentes membresías mensuales y servicios puntuales de edición de video y posicionamiento SEO en Google para todo tipo de negocios y marcas. No exigimos experiencia previa ni horarios fijos: trabajas totalmente lib",
+      "posted_at": "2026-12-11T23:58:04Z",
+      "url": "https://www.freelancer.com/projects/40862314",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862297,
+      "title": "Blender Sword Combo Animation",
+      "summary": "Attack Animation for a Swordsman Character in Blender The project consists of animating the 3D skeleton of a swordsman character, using existing animations as references for inspiration only. A \".blend\" file will be provided containing a 3D character model and a reference animati",
+      "posted_at": "2026-12-11T23:35:25Z",
+      "url": "https://www.freelancer.com/projects/40862297",
+      "source": "Freelancer",
+      "matches": [
+        "Blender"
+      ]
+    },
+    {
+      "id": 40862296,
+      "title": "Clean Professional Instagram Reel Edit -- 2",
+      "summary": "I need a social media short video edited for Instagram Reels in a clean, professional style with simple on-screen text. I will provide the raw footage and any reference videos. Please create a polished Reel with clean cuts, smooth transitions, color correction, well-synced music,",
+      "posted_at": "2026-12-11T23:33:33Z",
+      "url": "https://www.freelancer.com/projects/40862296",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862289,
+      "title": "Independent Magento 2 Developer Needed",
+      "summary": "Independent Magento 2 Developer — Flexible Part-Time Work We’re looking for an experienced independent Magento 2 developer for ongoing, flexible part-time work on our existing online stores. Individual freelancers only. We are not looking for agencies, development companies, or o",
+      "posted_at": "2026-12-11T23:23:00Z",
+      "url": "https://www.freelancer.com/projects/40862289",
+      "source": "Freelancer",
+      "matches": [
+        "AI automation"
+      ]
+    },
+    {
+      "id": 40862281,
+      "title": "AI Automation Agent Development",
+      "summary": "Long Term Collaboration MODA Windows & Doors Thailand is looking for an experienced AI Agent Developer to design, develop, implement and maintain an integrated AI ecosystem across our company. Our objective is to automate and optimize business operations, including management, sa",
+      "posted_at": "2026-12-11T23:15:50Z",
+      "url": "https://www.freelancer.com/projects/40862281",
+      "source": "Freelancer",
+      "matches": [
+        "AI automation"
+      ]
+    },
+    {
+      "id": 40862279,
+      "title": "Connect AI for Internal Operations",
+      "summary": "I need AI tools connected to our internal operations to streamline customer support and email replies, document search and summaries, and data entry and report creation. The solution should help staff work faster while keeping appropriate oversight in place. The AI should ask for",
+      "posted_at": "2026-12-11T23:15:50Z",
+      "url": "https://www.freelancer.com/projects/40862279",
+      "source": "Freelancer",
+      "matches": [
+        "AI automation"
+      ]
+    },
+    {
+      "id": 40862275,
+      "title": "Social Video Creator for Brand Awareness",
+      "summary": "I'm looking for a part-time contractor to script, shoot, and edit engaging Instagram reels and LinkedIn videos. The goal is to build brand awareness and trust among potential customers. Video Types: - Founder or team members speaking on camera - Customer stories, tips, or product",
+      "posted_at": "2026-12-11T23:07:37Z",
+      "url": "https://www.freelancer.com/projects/40862275",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862250,
+      "title": "Punjabi Food Vlog Video Editor",
+      "summary": "I need a skilled video editor for my Punjabi food vlogs. Key Requirements: - Cinematic food shots with color effects - Highlight my reactions and Punjabi commentary - No captions, only my original voice Ideal Skills and Experience: - Experience with food vlogging - Proficient in ",
+      "posted_at": "2026-12-11T22:35:48Z",
+      "url": "https://www.freelancer.com/projects/40862250",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862246,
+      "title": "Refine/Finalize Guestbook Web & iPad App",
+      "summary": "Developer Needed – Refine Existing Web App & Create iPad App I'm looking for a developer to help finalize an existing digital guestbook application built using Manus and prepare it for commercial launch. The application is already largely functional, with the core features, inter",
+      "posted_at": "2026-12-11T22:27:20Z",
+      "url": "https://www.freelancer.com/projects/40862246",
+      "source": "Freelancer",
+      "matches": [
+        "web design",
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40862239,
+      "title": "Elegant Wedding Reel Creative Package",
+      "summary": "I need a priced set of Instagram Reel creatives for social posting, created without AI. The Reels should use the photos and video clips I provide and focus on elegant wedding details and decor. Please feature venue elements, lighting, signage, and decorations in polished, visuall",
+      "posted_at": "2026-12-11T22:14:03Z",
+      "url": "https://www.freelancer.com/projects/40862239",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862233,
+      "title": "Android VPN App Development",
+      "summary": "I'm looking to develop an Android VPN app primarily for accessing websites and apps blocked in certain locations. The app should allow users to sign in with Google and automatically select the fastest VPN location. Key requirements: - VPN functionality to bypass geo-restrictions ",
+      "posted_at": "2026-12-11T22:12:13Z",
+      "url": "https://www.freelancer.com/projects/40862233",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40855334,
+      "title": "Social Media Content Creation and Video Editing for Barbie Dream Trailer Restoration",
+      "summary": "I'm embarking on an exciting year-long horse trailer restoration called the Barbie Dream Trailer, and my journey has already generated over 350,000 views within its first week! I'm looking for a creative videographer/editor for a long-term working relationship rather than a one-t",
+      "posted_at": "2026-12-11T22:03:57Z",
+      "url": "https://www.freelancer.com/projects/40855334",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862234,
+      "title": "E-commerce Website & Growth Marketing Strategy",
+      "summary": "A comprehensive project description for a Website Development and Digital Marketing project should clearly articulate the problem, the solution, and the measurable results. Integrating these two components ensures a strong online presence that not only attracts traffic but conver",
+      "posted_at": "2026-12-11T22:00:19Z",
+      "url": "https://www.freelancer.com/projects/40862234",
+      "source": "Freelancer",
+      "matches": [
+        "web design",
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40862221,
+      "title": "Daily TikTok Video Creation & Uploads -- 2",
+      "summary": "cheap video creator that can produce 5 videos a day and upload to my tik tok ? no more than $50 amonth",
+      "posted_at": "2026-12-11T21:44:37Z",
+      "url": "https://www.freelancer.com/projects/40862221",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862212,
+      "title": "Realism-Fantasy Country Song Video",
+      "summary": "I'm seeking a creative professional to produce a music video for my original country song. The video should blend realism with fantasy elements, enhancing the song's narrative. Requirements: - Realistic scenes of country life - Fantasy elements in select scenes, like wide open sp",
+      "posted_at": "2026-12-11T21:34:31Z",
+      "url": "https://www.freelancer.com/projects/40862212",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862206,
+      "title": "Small custom web app (MVP): user login, one core feature + admin dashboard",
+      "summary": "I'm looking for a developer to build a small, focused first version (MVP) of a custom web app. The scope is deliberately kept tight to fit the budget; more features will follow later as separate paid milestones for the right person. SCOPE (version 1) 1. User accounts: sign up, lo",
+      "posted_at": "2026-12-11T21:26:07Z",
+      "url": "https://www.freelancer.com/projects/40862206",
+      "source": "Freelancer",
+      "matches": [
+        "web design"
+      ]
+    },
+    {
+      "id": 40862187,
+      "title": "Review YouTube Content in Brazilian Portuguese",
+      "summary": "I need a native Brazilian Portuguese speaker to review YouTube video wording, with a primary focus on making the language sound natural for a Brazilian audience. Please correct grammar and spelling where needed, while also refining phrasing so it feels more natural and conversati",
+      "posted_at": "2026-12-11T21:06:03Z",
+      "url": "https://www.freelancer.com/projects/40862187",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862182,
+      "title": "Lip Sync Party Videography",
+      "summary": "I need a videographer to tape a 2-3 hour lip-sync party in Bluffton on Saturday, January 16th. Requirements: - Capture each performance and contestant - Film with a mix of wide stage shots and close-ups - Deliver one full video of every performance after the event WITH 10 COPIES ",
+      "posted_at": "2026-12-11T21:04:26Z",
+      "url": "https://www.freelancer.com/projects/40862182",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862172,
+      "title": "Lead ShopCity Uganda Social Media Launch",
+      "summary": "I am looking for a skilled marketer and social media manager to join our company which is starting operations in Uganda. Shoplist International Ltd is launching ShopCity, a platform for connecting Local businesses with local customers. The candidate will be responsible for taking",
+      "posted_at": "2026-12-11T20:42:49Z",
+      "url": "https://www.freelancer.com/projects/40862172",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862168,
+      "title": "Cinematic Investment Conference Promo",
+      "summary": "I need an inspirational, cinematic promo video edited for an investment conference in London, with the main goal of attracting investors and sponsors. Please create a polished, premium-feeling video using past conference highlights and speaker footage. The final edit should build",
+      "posted_at": "2026-12-11T20:40:37Z",
+      "url": "https://www.freelancer.com/projects/40862168",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40858747,
+      "title": "Ethnic Wear UGC Reviews for Reels",
+      "summary": "You are seeking a Mumbai-based (preferred) female content creator to model women's ethnic wear and create reels showcasing the fit, embroidery, and design details. The freelancer will handle end-to-end tasks, including modeling, filming, editing, sound, and lighting. The final re",
+      "posted_at": "2026-12-11T20:37:34Z",
+      "url": "https://www.freelancer.com/projects/40858747",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862144,
+      "title": "Web Design (UX/UI) for a German Software Company: Distinctive, Modern, with Scroll Animations",
+      "summary": "We are a software development company based in Germany with around 25 people. We build custom software, AI solutions, process optimization and automation/robotics projects. Many of our clients are mid-sized industrial and manufacturing companies, but we also work for clients in o",
+      "posted_at": "2026-12-11T20:20:58Z",
+      "url": "https://www.freelancer.com/projects/40862144",
+      "source": "Freelancer",
+      "matches": [
+        "web design",
+        "UI UX",
+        "AI automation"
+      ]
+    },
+    {
+      "id": 40862141,
+      "title": "Bilingual Football Predictions App Development",
+      "summary": "Football AI Predictions Mobile App (iOS & Android) – Custom Branding, French/English, Mobile Money (DR Congo) Budget : 300-600 USD I need an experienced mobile developer to build a ready-to-publish iOS & Android app offering football match predictions for the DR Congo market. The",
+      "posted_at": "2026-12-11T20:13:57Z",
+      "url": "https://www.freelancer.com/projects/40862141",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40862122,
+      "title": "Military Aircraft 3D Model for Simulation",
+      "summary": "I'm looking for a highly skilled 3D modeler to create a detailed military aircraft model for a flight simulator or video game. The model should include: - Detailed exterior - Cockpit interior - Moving parts (landing gear, control surfaces) Ideal skills and experience: - Proficien",
+      "posted_at": "2026-12-11T19:56:02Z",
+      "url": "https://www.freelancer.com/projects/40862122",
+      "source": "Freelancer",
+      "matches": [
+        "Blender"
+      ]
+    },
+    {
+      "id": 40862120,
+      "title": "Clean Modern Editable Logo",
+      "summary": "I need a simple, clean, and modern logo for my personal brand or creative business. The design should combine a simple symbol with my name in a polished, memorable way. Please provide the final logo in editable source format along with high-resolution files suitable for web and p",
+      "posted_at": "2026-12-11T19:53:00Z",
+      "url": "https://www.freelancer.com/projects/40862120",
+      "source": "Freelancer",
+      "matches": [
+        "web design"
+      ]
+    },
+    {
+      "id": 40862112,
+      "title": "Créer un site de vente",
+      "summary": "Je souhaite créer ou modifier un site web dont l’objectif principal est de vendre des produits ou d’accepter des réservations. Le site devra offrir une expérience claire et fluide, avec une présentation professionnelle des offres et un parcours simple pour les clients. J’attends ",
+      "posted_at": "2026-12-11T19:45:41Z",
+      "url": "https://www.freelancer.com/projects/40862112",
+      "source": "Freelancer",
+      "matches": [
+        "web design"
+      ]
+    },
+    {
+      "id": 40862106,
+      "title": "Fast-Paced Promotional Video Editing -- 2",
+      "summary": "I need business or promotional videos edited in a fast-paced style with captions, music, and effects. The final videos should feel polished, engaging, and suitable for marketing or promotional use. Please handle smooth pacing, clean cuts, caption placement, music selection, and r",
+      "posted_at": "2026-12-11T19:40:37Z",
+      "url": "https://www.freelancer.com/projects/40862106",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862105,
+      "title": "AI Pharma Video Creation",
+      "summary": "I need high-quality AI-generated videos for the medical and pharmacy category. The work will cover different video formats, including product explainer videos, training videos for healthcare staff, and social media promotional videos. Initial topics will include: - Medicine or pr",
+      "posted_at": "2026-12-11T19:39:50Z",
+      "url": "https://www.freelancer.com/projects/40862105",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40862062,
+      "title": "Shopify Bookstore",
+      "summary": "I need a clean, fast, SEO-friendly, and fully mobile-responsive Shopify website for an online bookstore and publishing brand, designed to align closely with our existing brand identity. Customers should be able to buy printed books online, purchase digital books for download, and",
+      "posted_at": "2026-12-11T19:02:38Z",
+      "url": "https://www.freelancer.com/projects/40862062",
+      "source": "Freelancer",
+      "matches": [
+        "web design"
+      ]
+    },
+    {
+      "id": 40862063,
+      "title": "MD Real Estate Website programming",
+      "summary": "GoHighLevel Website Developer Needed REAL ESTATE ADVISORY WEBSITE We’re looking for an experienced GoHighLevel developer to build a professional website for MD Real Estate Advisory Group, focused on commercial and industrial real estate, land development, builder services, and re",
+      "posted_at": "2026-12-11T19:01:58Z",
+      "url": "https://www.freelancer.com/projects/40862063",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40862057,
+      "title": "COO to Launch AI Builder",
+      "summary": "I need a COO to help turn our AI Builder into a ready-to-sell product for small businesses and solo founders. You will take ownership of operational planning and execution as we move from product development toward launch. This includes helping define priorities, coordinate the t",
+      "posted_at": "2026-12-11T18:57:49Z",
+      "url": "https://www.freelancer.com/projects/40862057",
+      "source": "Freelancer",
+      "matches": [
+        "AI automation"
+      ]
+    },
+    {
+      "id": 40862018,
+      "title": "Graphic Design Support Needed -- 2",
+      "summary": "New Recruits needed I need a graphic designer to create polished, professional visual designs for my business. Please share examples of your previous work and let me know the types of design projects you can support, such as branding, digital content, or print materials.",
+      "posted_at": "2026-12-11T18:27:09Z",
+      "url": "https://www.freelancer.com/projects/40862018",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40862020,
+      "title": "AI Animated Reels Video Editor",
+      "summary": "I need engaging Instagram Reels and other short-form videos created from scripts I provide. Since visuals will need to be created from the script, the work includes both video editing and AI-assisted content creation. The preferred visual style is animated graphics, text, and ill",
+      "posted_at": "2026-12-11T18:21:27Z",
+      "url": "https://www.freelancer.com/projects/40862020",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40861863,
+      "title": "Home theater setup: Apple TV + BenQ projector + Onkyo receiver – West Hollywood 90069",
+      "summary": "Home theater setup: Apple TV + BenQ projector + Onkyo receiver – West Hollywood 90069 Looking for an independent AV tech to configure an existing system in West Hollywood / Hollywood Hills (90069). No mounting or construction. Equipment: BenQ ceiling projector, Onkyo TX-NR787 9.2",
+      "posted_at": "2026-12-11T18:03:17Z",
+      "url": "https://www.freelancer.com/projects/40861863",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40861983,
+      "title": "SaaS Product-to-YouTube Video Editor",
+      "summary": "I need a SaaS product that turns product details into complete YouTube videos. Users should be able to enter a product name, description, and price; upload product photos, videos, and a logo; or provide a website link or online store product link. The software should automaticall",
+      "posted_at": "2026-12-11T17:51:02Z",
+      "url": "https://www.freelancer.com/projects/40861983",
+      "source": "Freelancer",
+      "matches": [
+        "video editing"
+      ]
+    },
+    {
+      "id": 40861873,
+      "title": "Branded iPad Feedback Kiosk App",
+      "summary": "I need a bespoke iPad app that lets customers provide feedback on my company’s services. The app must launch directly into a kiosk-style survey experience so customers can begin completing it as soon as they tap the app. The survey should collect a mix of ratings, written comment",
+      "posted_at": "2026-12-11T15:57:44Z",
+      "url": "https://www.freelancer.com/projects/40861873",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861871,
+      "title": "Character Model Sheet for 3D Animation – Original Dark Sci-Fi Series",
+      "summary": "I need a professional character model sheet for my original dark sci-fi/fantasy series, Grimsfear-9 Chronicles. The sheet will be used to build the character as a 3D model in Blender for animation. Character: Sol, the main character, a young Black man. I'll provide reference imag",
+      "posted_at": "2026-12-11T15:57:31Z",
+      "url": "https://www.freelancer.com/projects/40861871",
+      "source": "Freelancer",
+      "matches": [
+        "Blender"
+      ]
+    },
+    {
+      "id": 40861831,
+      "title": "Build Xora Live – Scalable Social Audio App for iOS & Android",
+      "summary": "Looking for an Experienced Development Team for Xora Live – Long-Term Cooperation I am looking for a highly experienced and professional developer or development company to work on my social audio application, Xora Live. The design phase is almost complete. The project is large, ",
+      "posted_at": "2026-12-11T15:43:33Z",
+      "url": "https://www.freelancer.com/projects/40861831",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40861762,
+      "title": "Promotional YouTube Shorts Editing",
+      "summary": "I need a short, engaging promotional video edited for YouTube Shorts to help promote a product or service. The final video should be visually polished, attention-grabbing, and optimized for the vertical YouTube Shorts format. Please use smooth transitions, effective pacing, color",
+      "posted_at": "2026-12-11T14:42:29Z",
+      "url": "https://www.freelancer.com/projects/40861762",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861743,
+      "title": "Redesign and Rebuild Laravel Platform",
+      "summary": "# Complete Website Redesign & Rebuild – PHP Laravel Developer We are looking for an experienced PHP/Laravel developer or development team to analyse, redesign and rebuild an existing website into a modern, professional and fully responsive platform. ### 1. First, explore the exis",
+      "posted_at": "2026-12-11T14:30:32Z",
+      "url": "https://www.freelancer.com/projects/40861743",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40861718,
+      "title": "Professional Modern Website Development",
+      "summary": "I am looking for an experienced professional web developer to build a modern, premium-quality website. **Main requirements:** - Modern, attractive and professional design. - Fully responsive on desktop, tablets and mobile devices. - Smooth animations and interactive elements. - F",
+      "posted_at": "2026-12-11T14:16:18Z",
+      "url": "https://www.freelancer.com/projects/40861718",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40861696,
+      "title": "Android E-Detailing App Development",
+      "summary": "I'm seeking an experienced Android developer to create an E-Detailing application for my sales team. The primary function of this app is to showcase interactive product pages to our customers during sales visits. Key Requirements: - Sales representatives need to display product p",
+      "posted_at": "2026-12-11T13:56:02Z",
+      "url": "https://www.freelancer.com/projects/40861696",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40861691,
+      "title": "Commission-Based Sales Lead for Digital Marketing & Web Development Agency",
+      "summary": "About K.Mediahouse K.Mediahouse is a growing digital marketing, creative and technology agency helping businesses build their online presence and grow through digital solutions. We are looking for our first motivated Sales Lead / Business Development Executive to help us acquire ",
+      "posted_at": "2026-12-11T13:54:30Z",
+      "url": "https://www.freelancer.com/projects/40861691",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861625,
+      "title": "Launch a Trusted Real Estate Brand",
+      "summary": "I need a marketing team to help launch a new real estate brand focused on building trust and awareness in the local area. The scope includes creating a professional website, establishing social media channels, and developing marketing materials that present the brand consistently",
+      "posted_at": "2026-12-11T12:51:06Z",
+      "url": "https://www.freelancer.com/projects/40861625",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861619,
+      "title": "Freelance Digital Marketing & Performance Marketing Specialist",
+      "summary": "Freelance Digital Marketing & Performance Marketing Specialist SEO | Lead Generation | Paid Search | Social Media | Branding & Content Creation Company: Endera Motors LLC Position Type: Freelance / Independent Contractor Location: Remote Engagement: Project-based with potential f",
+      "posted_at": "2026-12-11T12:46:06Z",
+      "url": "https://www.freelancer.com/projects/40861619",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861612,
+      "title": "Shopify Store Setup for Export-Quality Powdered Foods",
+      "summary": "I want to launch a Shopify store selling high-quality dried vegetable and fruit powders to both Indian and international markets. I need support with: • Finding reliable suppliers or manufacturers (domestic and international) offering the best quality and pricing, willing to work",
+      "posted_at": "2026-12-11T12:40:23Z",
+      "url": "https://www.freelancer.com/projects/40861612",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861563,
+      "title": "Drive Qualified Leads for YOSIRIS",
+      "summary": "I'm looking for an experienced digital marketing specialist to help grow YOSIRIS, a digital agency specializing in website development, redesigns, e-commerce and AI automation. Responsibilities: - Fully optimize our Facebook and Instagram business profiles. - Publish our two exis",
+      "posted_at": "2026-12-11T11:58:32Z",
+      "url": "https://www.freelancer.com/projects/40861563",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861535,
+      "title": "Grow Automotive Brand and Local Leads",
+      "summary": "We are looking for an experienced and creative Digital Marketing & Branding Specialist to manage and grow the online and offline presence of **The Mechanic Bay – Art of Automotive Care**, a multi-brand automotive service centre located in Manjari Budruk, Pune, Maharashtra, India.",
+      "posted_at": "2026-12-11T11:33:54Z",
+      "url": "https://www.freelancer.com/projects/40861535",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861505,
+      "title": "Update presentation and branding for 4 products so it can be used in Flyers, web and packaging",
+      "summary": "Paid sample ($100): range flyer for 4 products. The best one gets the full job. About us We are a small European company selling a few simple physical products for professional work vehicles: about ten products under four product names. Each product has its own logo and they shar",
+      "posted_at": "2026-12-11T11:08:30Z",
+      "url": "https://www.freelancer.com/projects/40861505",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861467,
+      "title": "travel kitty",
+      "summary": "Project title UX/UI expert for a travel booking mobile app (enhancement of main pages) Category Design, Media & Architecture → UX / UI Design (Upwork: Design & Creative → Product Design) Skills / tags (up to 5–10) UX Design · UI Design · Mobile App Design · Figma · Usability Test",
+      "posted_at": "2026-12-11T10:36:56Z",
+      "url": "https://www.freelancer.com/projects/40861467",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40861355,
+      "title": "Premium Interactive WordPress Corporate Website",
+      "summary": "## Creative WordPress Designer & Developer – Premium Corporate Technology Website We are looking for a highly creative WordPress designer and developer to transform an existing industrial technology company's website into a premium, internationally positioned digital experience. ",
+      "posted_at": "2026-12-11T08:58:27Z",
+      "url": "https://www.freelancer.com/projects/40861355",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40861304,
+      "title": "need a professional nonprofit member handbook similar to this. Up to 50 pages, unlimited revisions custom branding, editable files and paperback formatting . Print ready pdf",
+      "summary": "I need a professional, custom-branded member handbook for a Community or charity organization, created from scratch. The handbook should be up to 50 pages and written in a clear, welcoming, easy-to-understand style suitable for members. Please handle both the content development ",
+      "posted_at": "2026-12-11T08:15:11Z",
+      "url": "https://www.freelancer.com/projects/40861304",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861294,
+      "title": "Build Modern Community Platform",
+      "summary": "I need a clean, modern, mobile-friendly website for an online community centered around topic-based discussion groups. Members should be able to browse available groups, view them openly, and join any group without needing approval. The platform should have intuitive navigation a",
+      "posted_at": "2026-12-11T08:08:30Z",
+      "url": "https://www.freelancer.com/projects/40861294",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40861260,
+      "title": "Exhibition Stall Photographer & Reel Creator",
+      "summary": "Freelance Photographer Required – Khadya Khurak 2026 We are participating in **Khadya Khurak 2026**, taking place from **16th to 19th December 2026** at the Helipad Exhibition Centre, Gandhinagar, Gujarat. We are looking for a freelance photographer to capture professional photog",
+      "posted_at": "2026-12-11T07:43:38Z",
+      "url": "https://www.freelancer.com/projects/40861260",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861222,
+      "title": "Instagram & WhatsApp Post Designer",
+      "summary": "I need a talented designer to create engaging posts for Instagram and WhatsApp Status. The primary goal is to promote our individual products and services. Key requirements: - 2-3 posts per week - Eye-catching and professional designs - Consistent branding across all posts - Abil",
+      "posted_at": "2026-12-11T07:19:36Z",
+      "url": "https://www.freelancer.com/projects/40861222",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861223,
+      "title": "Instagram & WhatsApp Post Designer -- 2",
+      "summary": "I need a talented designer to create engaging posts for Instagram and WhatsApp Status. The primary goal is to promote our individual products and services. Key requirements: - 2-3 posts per week - Eye-catching and professional designs - Consistent branding across all posts - Abil",
+      "posted_at": "2026-12-11T07:19:19Z",
+      "url": "https://www.freelancer.com/projects/40861223",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861198,
+      "title": "Daily Short-Form Video Editing",
+      "summary": "Project Description We are looking for a creative and reliable Video Editor for our dance education brand, Dance Dreams Academy, based in India. We are looking for someone who can work remotely on a regular, long-term basis and create engaging short-form videos for our social med",
+      "posted_at": "2026-12-11T07:01:51Z",
+      "url": "https://www.freelancer.com/projects/40861198",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861199,
+      "title": "UI/UX Creative Web Designer Needed to redesign HOMEPAGE! (NO AI)",
+      "summary": "(Note: Don't apply if you are not ready to put efforts and time and just trying to take this project and new freelancers are most welcome, don't think if there are too many bids or bigger freelancers, chance will be given to only right candidate) I want only homepage redesign and",
+      "posted_at": "2026-12-11T07:01:29Z",
+      "url": "https://www.freelancer.com/projects/40861199",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40861113,
+      "title": "ARKit Facial Rigger Needed",
+      "summary": "Hello! I'm looking for a faical rigger , can you give a rough quote following scenarios 1: Realistic male and female base meshes (bodies rigged ). need general facial 52ARkit Both have the same topology. So 52arkit facial rig on male first and a quick transfer to female morph ,, ",
+      "posted_at": "2026-12-11T06:04:10Z",
+      "url": "https://www.freelancer.com/projects/40861113",
+      "source": "Freelancer",
+      "matches": [
+        "Blender"
+      ]
+    },
+    {
+      "id": 40861072,
+      "title": "Restaurant Discount Flyer Design",
+      "summary": "I need a promotional flyer designed for my restaurant to highlight a percentage or money-off discount. The design will be posted on social media, so it should be visually engaging, easy to read on mobile devices, and clearly communicate the offer and restaurant branding. Please p",
+      "posted_at": "2026-12-11T05:29:23Z",
+      "url": "https://www.freelancer.com/projects/40861072",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861070,
+      "title": "Sapphic Office Comedy Book Cover",
+      "summary": "Project Overview I am seeking an experienced fiction book cover designer to create the Kindle e-book cover for Do You Like Girls? (Book 1 of a multi-book series) by Vivian Ozma. Genre & Tone • Genre: Contemporary Erotic Satire / Sapphic Office Comedy / High-Concept Corporate Thri",
+      "posted_at": "2026-12-11T05:28:04Z",
+      "url": "https://www.freelancer.com/projects/40861070",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861055,
+      "title": "User Connection Mobile App Development",
+      "summary": "I need a mobile app that connects users with each other through private messages and voice or video calls. Key features should include: - User profiles - Private messaging functionality - Voice and video call integration - User discovery options Ideal candidates will have: - Expe",
+      "posted_at": "2026-12-11T05:21:14Z",
+      "url": "https://www.freelancer.com/projects/40861055",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40861045,
+      "title": "Brand Logo and Posters for Services",
+      "summary": "I need a professional brand logo and poster designs for my service-based business focused on cleaning, repairs, or maintenance. The logo should create a clear, trustworthy identity that can be used across business materials. The posters should match the same branding and communic",
+      "posted_at": "2026-12-11T05:15:00Z",
+      "url": "https://www.freelancer.com/projects/40861045",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40861023,
+      "title": "Realistic Statue 3D Modeling",
+      "summary": "I need a Blender artist to create a detailed 3D model of a realistic person or animal statue. The final model should have accurate proportions, sculpted details, and a clean finish suitable for a high-quality statue. I am looking for someone who can add some finishing touches to ",
+      "posted_at": "2026-12-11T05:02:13Z",
+      "url": "https://www.freelancer.com/projects/40861023",
+      "source": "Freelancer",
+      "matches": [
+        "Blender"
+      ]
+    },
+    {
+      "id": 40860994,
+      "title": "Commission-Based UAE Client & Referral Partner Acquisition - 10/12/2026 23:34 EST",
+      "summary": "Commission-Based UAE Client & Referral Partner Acquisition I am looking for a commission-based business development / referral partner for Klarwerth with focus on the UAE / Dubai market. Klarwerth is a Germany-based digital service for structured websites, storefronts, relaunches",
+      "posted_at": "2026-12-11T04:48:16Z",
+      "url": "https://www.freelancer.com/projects/40860994",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40860990,
+      "title": "Custom Legal Consultation Platform Development",
+      "summary": "Job Title: Custom Legal Consultation Website Development – Fintolit.com Reference Project Description I am looking for an experienced freelance web developer to build a professional legal consultation website inspired by https://www.fintolit.com/ I do NOT want a basic template-ba",
+      "posted_at": "2026-12-11T04:29:15Z",
+      "url": "https://www.freelancer.com/projects/40860990",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40860876,
+      "title": "Business Development Executive (Commission-Based) – 25% Commission",
+      "summary": "We are looking for enthusiastic and self-motivated Business Development Executives to help us find clients for our web development, mobile app development, and custom software development services. Commission 25% commission on the total project value for every successfully closed",
+      "posted_at": "2026-12-11T02:55:31Z",
+      "url": "https://www.freelancer.com/projects/40860876",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40860840,
+      "title": "Cinematic AI Music Video for track titled: Mother Earth Can't Breathe",
+      "summary": "Cinematic AI Music Video – Mother Earth Can’t Breathe Project Overview I am looking for a creative and experienced AI music video creator to produce an emotionally powerful, cinematic music video for **ONE TrAIbe**, a genre-defying musical collective under TrAIbe Records. The son",
+      "posted_at": "2026-12-11T02:48:37Z",
+      "url": "https://www.freelancer.com/projects/40860840",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
+      ]
+    },
+    {
+      "id": 40860822,
+      "title": "UI designer for a modern desktop email app: 3-5 Figma mockups (paid first round)",
+      "summary": "Emaili LLC makes Zackem (zackem.ai), a free email app for Windows and Mac: all of a person's email accounts in one window, with a built-in AI assistant (summaries, reply writing, dates to the calendar, bills and receipts). The engine works. The screens do not look the way we want",
+      "posted_at": "2026-12-11T02:20:08Z",
+      "url": "https://www.freelancer.com/projects/40860822",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40860787,
+      "title": "Custom WordPress LMS Platform Enhancement",
+      "summary": "We are looking for an experienced WordPress developer to improve, extend and professionalise our existing online learning platform, the Online Veiligheidsacademie (OVA), a Dutch educational platform specialising in security, law enforcement and safety training. Our existing platf",
+      "posted_at": "2026-12-11T01:43:13Z",
+      "url": "https://www.freelancer.com/projects/40860787",
+      "source": "Freelancer",
+      "matches": [
+        "UI UX"
+      ]
+    },
+    {
+      "id": 40860744,
+      "title": "Cinematic Boxing YouTube Video Editor",
+      "summary": "I’m building a boxing YouTube channel and need a reliable editor for ongoing videos under five minutes. The main focus will be sparring and fight highlights, edited with an intense, dramatic fight-promo feel similar to UFC promotional content. I will provide footage from training",
+      "posted_at": "2026-12-11T01:04:11Z",
+      "url": "https://www.freelancer.com/projects/40860744",
+      "source": "Freelancer",
+      "matches": [
+        "branding"
       ]
     },
     {
@@ -131,52 +916,7 @@
       "url": "https://www.freelancer.com/projects/40860645",
       "source": "Freelancer",
       "matches": [
-        "web design",
         "branding"
-      ]
-    },
-    {
-      "id": 40860642,
-      "title": "Teach Me AI App Reels",
-      "summary": "I want to learn how to create short, promotional Instagram Reels for my mobile app using AI tools. The focus is on fast-paced videos that combine app screen recordings with engaging on-screen text. Please teach me a practical workflow I can repeat on my own, from planning the Ree",
-      "posted_at": "2026-12-10T23:11:42Z",
-      "url": "https://www.freelancer.com/projects/40860642",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860628,
-      "title": "Build a Shopify Storefront",
-      "summary": "I have a product and brand idea and need a Shopify store built for physical products that need shipping. My product photos and descriptions are ready to add. Please create the store design and setup, then build clear product pages and collections that match the brand and provide ",
-      "posted_at": "2026-12-10T23:03:16Z",
-      "url": "https://www.freelancer.com/projects/40860628",
-      "source": "Freelancer",
-      "matches": [
-        "web design"
-      ]
-    },
-    {
-      "id": 40860588,
-      "title": "Realistic AI Laser Treatment Videos",
-      "summary": "I need 2–3 high-quality AI-generated videos, each approximately 45 seconds long, to demonstrate a skin treatment offered at my clinic. The videos must be realistic and lifelike, not cartoon-style or generic. They should clearly visualise what the laser does within the skin, inclu",
-      "posted_at": "2026-12-10T22:27:18Z",
-      "url": "https://www.freelancer.com/projects/40860588",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860583,
-      "title": "Cinematic Viper Vehicle Reveal",
-      "summary": "Desired Outcome The final presentation should make the Viper feel less like a product demonstration and more like the reveal of a flagship performance vehicle. The opening sequence should leave viewers with a lasting impression of power, engineering excellence, and premium design",
-      "posted_at": "2026-12-10T22:24:52Z",
-      "url": "https://www.freelancer.com/projects/40860583",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
       ]
     },
     {
@@ -187,30 +927,7 @@
       "url": "https://www.freelancer.com/projects/40860576",
       "source": "Freelancer",
       "matches": [
-        "web design",
         "UI UX"
-      ]
-    },
-    {
-      "id": 40860560,
-      "title": "Uplifting Pet Memorial Video",
-      "summary": "I need a warm and uplifting pet memorial video. The video should celebrate their life. Requirements: - Incorporate photos of my pet and short video clips - Add text with their name, dates, and messages - Music selection will be provided Ideal Skills and Experience: - Video editin",
-      "posted_at": "2026-12-10T21:59:02Z",
-      "url": "https://www.freelancer.com/projects/40860560",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860539,
-      "title": "Upgrade OpenCart and Preserve Integrations",
-      "summary": "I need to update my current OpenCart 3.0.3.6 store to the latest OpenCart version. The migration must preserve everything from the existing store, including products, customers, orders, store settings, current design, extensions, and any custom changes. Stripe payment processing ",
-      "posted_at": "2026-12-10T21:39:20Z",
-      "url": "https://www.freelancer.com/projects/40860539",
-      "source": "Freelancer",
-      "matches": [
-        "web design"
       ]
     },
     {
@@ -221,220 +938,7 @@
       "url": "https://www.freelancer.com/projects/40860536",
       "source": "Freelancer",
       "matches": [
-        "web design",
         "UI UX"
-      ]
-    },
-    {
-      "id": 40860535,
-      "title": "Elegant 75th Birthday Tribute",
-      "summary": "I need an elegant yet fun slideshow video to celebrate our mothers 75th birthday, combining family photos and video clips with recorded messages from loved ones, favorite music, and meaningful quotes. The finished video should feel polished, personal, and celebratory. Please crea",
-      "posted_at": "2026-12-10T21:32:43Z",
-      "url": "https://www.freelancer.com/projects/40860535",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860525,
-      "title": "AI-Native Agency Operating System",
-      "summary": "# Seeking AI Systems Architect to Build an AI-Native Global Digital Agency Operating System We are building Yansh Digital, an AI-native digital agency designed to serve businesses across multiple industries and international markets. Our vision is to create an agency where specia",
-      "posted_at": "2026-12-10T21:23:33Z",
-      "url": "https://www.freelancer.com/projects/40860525",
-      "source": "Freelancer",
-      "matches": [
-        "AI automation"
-      ]
-    },
-    {
-      "id": 40860511,
-      "title": "VIP Transportation Management App",
-      "summary": "I need a private transportation management system for my VIP Black truck company, available as an iPhone/iPad app and a website. The web app should be accessible only by me, with a clean and practical dashboard that helps me manage daily operations in one place. The system must h",
-      "posted_at": "2026-12-10T21:03:16Z",
-      "url": "https://www.freelancer.com/projects/40860511",
-      "source": "Freelancer",
-      "matches": [
-        "web design"
-      ]
-    },
-    {
-      "id": 40860490,
-      "title": "Professional Freelancer Needed for Custom project",
-      "summary": "Hello, I am looking for a skilled, reliable, and professional freelancer to help me complete a high-quality project. I need someone who is serious, communicates well, and can deliver on time without excuses. *Project Description:* I need [clearly describe your project here - e.g.",
-      "posted_at": "2026-12-10T20:56:13Z",
-      "url": "https://www.freelancer.com/projects/40860490",
-      "source": "Freelancer",
-      "matches": [
-        "web design",
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860496,
-      "title": "Digital Agency Sales Growth Partner",
-      "summary": "# Project Title: End-to-End Sales & Growth Partner Required for a Digital Agency (Lead Generation, Social Media, Meta Ads & Client Acquisition) ## About Us We are Yansh Digital, a digital services agency that has been built from scratch. We already have: - A professionally develo",
-      "posted_at": "2026-12-10T20:47:45Z",
-      "url": "https://www.freelancer.com/projects/40860496",
-      "source": "Freelancer",
-      "matches": [
-        "AI automation"
-      ]
-    },
-    {
-      "id": 40860493,
-      "title": "Senior HighLevel implementer: sales system with official WhatsApp API and AI for real estate in Lima",
-      "summary": "Inmobiliarica SAC (www.inmobiliarica.com) is a real estate developer in Lima, Peru, with an in-house team of setters and closers. We need an experienced GoHighLevel specialist to design and launch a complete sales automation system inside our own HighLevel account, with everythin",
-      "posted_at": "2026-12-10T20:45:44Z",
-      "url": "https://www.freelancer.com/projects/40860493",
-      "source": "Freelancer",
-      "matches": [
-        "AI automation"
-      ]
-    },
-    {
-      "id": 40860485,
-      "title": "WordPress Hosting Website Design",
-      "summary": "I need a neat, professional WordPress website for my domain and hosting business. The main goal is to showcase hosting plans clearly and collect customer enquiries. The website should include: - Home page - Hosting plans page - About Us page - Contact page The hosting plans shoul",
-      "posted_at": "2026-12-10T20:38:27Z",
-      "url": "https://www.freelancer.com/projects/40860485",
-      "source": "Freelancer",
-      "matches": [
-        "web design"
-      ]
-    },
-    {
-      "id": 40860442,
-      "title": "Short-Form Video Editor for Meta Ads",
-      "summary": "We need a video editor who lives and breathes short-form direct-response ads. We run a business across multiple markets. Every new client we get comes from a Facebook or Instagram ad, which means our video creative is the business. We test new creative concepts every week, and we",
-      "posted_at": "2026-12-10T19:56:07Z",
-      "url": "https://www.freelancer.com/projects/40860442",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860441,
-      "title": "Create a Heartfelt Memorial Video",
-      "summary": "I need a short tribute video to honor a loved one who recently passed away. The video should combine photos with video messages from family and friends, along with a favorite music track or meaningful song. The final piece should feel quiet, heartfelt, and reflective, respectfull",
-      "posted_at": "2026-12-10T19:53:51Z",
-      "url": "https://www.freelancer.com/projects/40860441",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860406,
-      "title": "Create an Engaging Solo Guide Reel",
-      "summary": "I need a solo guide video edited for Instagram Reels in a fast-paced social media style. The final video should use engaging captions, music, and dynamic pacing to keep viewers watching. I will provide photos and text, and you will create the visuals using these materials along w",
-      "posted_at": "2026-12-10T19:42:23Z",
-      "url": "https://www.freelancer.com/projects/40860406",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860417,
-      "title": "Kreator Video Pendek Sosial Media",
-      "summary": "Saya membutuhkan konten kreator untuk membuat video pendek yang menarik untuk media sosial. Konten harus kreatif, relevan, dan mudah menarik perhatian audiens sejak awal. Saya terbuka untuk ide konsep, gaya editing, serta format video yang sesuai agar hasilnya efektif digunakan d",
-      "posted_at": "2026-12-10T19:34:23Z",
-      "url": "https://www.freelancer.com/projects/40860417",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860352,
-      "title": "Clean Social Media Reel Editing",
-      "summary": "I need a polished social media reel for Instagram or Facebook designed to get more views and followers. The video should have a clean, professional style with simple captions that are easy to read and engaging. Please deliver a final reel optimized for social media posting, with ",
-      "posted_at": "2026-12-10T18:37:40Z",
-      "url": "https://www.freelancer.com/projects/40860352",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860349,
-      "title": "Nightlife and Travel Video Editor -- 2",
-      "summary": "I'm seeking a skilled video editor to create unique, trendy montages from my travel and nightlife clips. The final videos should be suitable for Instagram Reels or TikTok. Key Requirements: - Dark, trendy aesthetic - Music beats synchronization - Smooth transitions Essential Skil",
-      "posted_at": "2026-12-10T18:31:55Z",
-      "url": "https://www.freelancer.com/projects/40860349",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860348,
-      "title": "Nightlife and Travel Video Editor",
-      "summary": "I'm seeking a skilled video editor to create unique, trendy montages from my travel and nightlife clips. The final videos should be suitable for Instagram Reels or TikTok. Key Requirements: - Dark, trendy aesthetic - Music beats synchronization - Smooth transitions Essential Skil",
-      "posted_at": "2026-12-10T18:31:54Z",
-      "url": "https://www.freelancer.com/projects/40860348",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860340,
-      "title": "Reels Video Editor Needed",
-      "summary": "I'm looking for a skilled video editor to create engaging reels in English. The content includes a mix of talking-to-camera and voice-over videos. Key Requirements: - Clean edits with captions for talking-to-camera videos and videos with Voice Overs for various businesses I work ",
-      "posted_at": "2026-12-10T18:26:55Z",
-      "url": "https://www.freelancer.com/projects/40860340",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860339,
-      "title": "India-Wide Freelance Photo & Video Network",
-      "summary": "PHOTOGRAPHER & VIDEOGRAPHER — CITY-WISE RECRUITMENT ACROSS INDIA Company: MARKETLINK Position: Freelance Photographer & Videographer Work Location: Your respective city in India Engagement: Long-term / Assignment-based Payment: Per Shoot / Per Assignment About MARKETLINK MARKETLI",
-      "posted_at": "2026-12-10T18:26:16Z",
-      "url": "https://www.freelancer.com/projects/40860339",
-      "source": "Freelancer",
-      "matches": [
-        "product photography",
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860337,
-      "title": "Hire Local Photographers Across India",
-      "summary": "PHOTOGRAPHER & VIDEOGRAPHER — CITY-WISE RECRUITMENT ACROSS INDIA Company: MARKETLINK Position: Freelance Photographer & Videographer Work Location: Your respective city in India Engagement: Long-term / Assignment-based Payment: Per Shoot / Per Assignment About MARKETLINK MARKETLI",
-      "posted_at": "2026-12-10T18:25:20Z",
-      "url": "https://www.freelancer.com/projects/40860337",
-      "source": "Freelancer",
-      "matches": [
-        "product photography",
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860332,
-      "title": "Remote Video Editor for MARKETLINK",
-      "summary": "Company: MARKETLINK Position: Video Editor Work Mode: Remote — Work from Anywhere in India Engagement: Long-term / Project-based Payment: Per video / Project-based About MARKETLINK MARKETLINK is a growing digital marketing agency working with businesses across India. We help bran",
-      "posted_at": "2026-12-10T18:21:13Z",
-      "url": "https://www.freelancer.com/projects/40860332",
-      "source": "Freelancer",
-      "matches": [
-        "video editing"
-      ]
-    },
-    {
-      "id": 40860309,
-      "title": "Launch Health Performance Website Fast",
-      "summary": "We are looking for a reliable web developer to launch Seeing the Elephant (STE), a health, rehabilitation and human performance website. The website design, branding, written content, graphics and functional React/TypeScript assessment application are already prepared. This proje",
-      "posted_at": "2026-12-10T18:06:32Z",
-      "url": "https://www.freelancer.com/projects/40860309",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
       ]
     },
     {
@@ -446,39 +950,6 @@
       "source": "Freelancer",
       "matches": [
         "Blender"
-      ]
-    },
-    {
-      "id": 39962049,
-      "title": "@MdImrannakib pro",
-      "summary": "> Hi there! I’m Md. Imran Nakib, a passionate Graphic Designer with a creative eye and over-the-top dedication to quality. I specialize in Logo Design, Business Cards, Social Media Posts, and Branding Designs that make brands stand out. My goal is to deliver modern, clean, and un",
-      "posted_at": "2026-12-10T17:49:44Z",
-      "url": "https://www.freelancer.com/projects/39962049",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40860279,
-      "title": "AI Workflow Automation Specialist",
-      "summary": "I need an expert to automate my workflow using AI tools. Your task will involve setting up a system that searches a public court system for defaults and judgments. Requirements: - Integrate with Outlook and Excel - Respond to Brokers & Underwriters & Admins & Contracts people giv",
-      "posted_at": "2026-12-10T17:49:15Z",
-      "url": "https://www.freelancer.com/projects/40860279",
-      "source": "Freelancer",
-      "matches": [
-        "AI automation"
-      ]
-    },
-    {
-      "id": 40860272,
-      "title": "Looking for a Partner to Collaborate on AI Training Industry",
-      "summary": "I am looking for a reliable and technically minded partner to collaborate on AI training projects and help develop and improve AI-powered software solutions. The goal is to work together on preparing and organizing training data, evaluating AI model outputs, improving model perfo",
-      "posted_at": "2026-12-10T17:43:31Z",
-      "url": "https://www.freelancer.com/projects/40860272",
-      "source": "Freelancer",
-      "matches": [
-        "AI automation"
       ]
     },
     {
@@ -515,39 +986,6 @@
       ]
     },
     {
-      "id": 40860220,
-      "title": "Psychology Therapy Booking Website -- 2",
-      "summary": "I'm seeking a skilled web developer to create a professional website aimed at helping people book therapy appointments. The site will need to facilitate the booking of in-person, video, and phone sessions. Key Requirements: - User-friendly interface for easy navigation - Secure l",
-      "posted_at": "2026-12-10T17:06:45Z",
-      "url": "https://www.freelancer.com/projects/40860220",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40860177,
-      "title": "UX/UI Designer for Travel eSIM Homepage Redesign (Desktop, Tablet & Mobile)",
-      "summary": "We are an international travel eSIM provider serving travelers across 195+ destinations. We are redesigning our homepage to help visitors check device compatibility, find their destination, and see prices faster, with a clear path to purchase and stronger trust signals. 1. Requir",
-      "posted_at": "2026-12-10T16:41:39Z",
-      "url": "https://www.freelancer.com/projects/40860177",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40860179,
-      "title": "Transform Script into AI-Enhanced Series",
-      "summary": "I'm seeking a skilled professional to help turn my scripted story into a live-action drama or romance series using AI. Key requirements: - Adapt existing script into episodic format - Integrate AI tools for production efficiency - Collaborate on story development and visual style",
-      "posted_at": "2026-12-10T16:40:52Z",
-      "url": "https://www.freelancer.com/projects/40860179",
-      "source": "Freelancer",
-      "matches": [
-        "AI automation"
-      ]
-    },
-    {
       "id": 40860170,
       "title": "HubSpot Website Refresh and Pages",
       "summary": "I need updates to my HubSpot marketing website that refresh the look and branding, add new pages to better explain our services or products, and improve lead generation. Some content and design materials are already available, but I need help completing the remaining text, images",
@@ -567,17 +1005,6 @@
       "source": "Freelancer",
       "matches": [
         "branding"
-      ]
-    },
-    {
-      "id": 40860140,
-      "title": "B2B Client Acquisition for Digital Agency",
-      "summary": "B2B Lead Generation & Client Acquisition Specialist We are Varikode Technology, a web development and digital growth agency looking for an experienced individual freelancer who can help us find and acquire new clients. Our services include: - Shopify and WooCommerce Development -",
-      "posted_at": "2026-12-10T16:13:21Z",
-      "url": "https://www.freelancer.com/projects/40860140",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
       ]
     },
     {
@@ -614,17 +1041,6 @@
       ]
     },
     {
-      "id": 40859988,
-      "title": "Realistic 3D Model Creation -- 2",
-      "summary": "I need a highly detailed and realistic 3D printable model. The model should be based on a specific object, place, or character. Requirements: - Expertise in 3D modeling - Ability to create realistic and detailed designs - Experience with 3D printing specifications - Portfolio sho",
-      "posted_at": "2026-12-10T14:01:07Z",
-      "url": "https://www.freelancer.com/projects/40859988",
-      "source": "Freelancer",
-      "matches": [
-        "Blender"
-      ]
-    },
-    {
       "id": 40859923,
       "title": "3D Male + Female Fitness Characters, Rig and Exercise Animations (Blender, mobile)",
       "summary": "About the project We're building a fitness app that shows every exercise with a 3D demonstrator that users can rotate on their phone in real time. We need one man and one woman, a clean shared rig, and natural, correct exercise motion. We're looking for a freelancer or small team",
@@ -633,281 +1049,6 @@
       "source": "Freelancer",
       "matches": [
         "Blender"
-      ]
-    },
-    {
-      "id": 40859891,
-      "title": "Social Media Executive for SME",
-      "summary": "# Freelance Opportunity – Social Media & Digital Marketing Executive **Looking for a Creative Freelancer / College Student** We are an established SME looking for a young, creative and enthusiastic freelancer to manage and grow our company's social media presence. **Platforms to ",
-      "posted_at": "2026-12-10T12:37:20Z",
-      "url": "https://www.freelancer.com/projects/40859891",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40859854,
-      "title": "Elevate Premium Hair Care Shopify Store",
-      "summary": "# Shopify Web Designer & Creative Brand Specialist – Premium Hair Care Brand I am looking for a talented and experienced Shopify designer with a strong creative eye for premium European and Scandinavian beauty brands. My brand, **Hair Sweden Professional**, combines professional ",
-      "posted_at": "2026-12-10T12:06:07Z",
-      "url": "https://www.freelancer.com/projects/40859854",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40859824,
-      "title": "Rebrand RustDesk Android APK",
-      "summary": "I need the RustDesk Android APK updated with new branding. Please apply the branding changes within the APK and provide a working, installable build once completed. The updated APK should retain RustDesk functionality while reflecting the new brand identity. Please share what bra",
-      "posted_at": "2026-12-10T11:33:08Z",
-      "url": "https://www.freelancer.com/projects/40859824",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40859744,
-      "title": "Professional IT Consulting Website Development",
-      "summary": "I'm seeking an experienced web developer to create a professional and corporate-style website for my IT consulting service, similar to https://numentica.com/. The primary goal of the website is to showcase our services and expertise. Key Services to Highlight: - Cloud, Data, and ",
-      "posted_at": "2026-12-10T10:24:27Z",
-      "url": "https://www.freelancer.com/projects/40859744",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40859685,
-      "title": "Build Integrated Digital Transformation Platform",
-      "summary": "WE ARE HIRING – FREELANCE SOFTWARE DEVELOPERS / DEVELOPMENT TEAM Location: Delhi NCR (On-Site / In-Person Collaboration) We are looking for experienced freelance developers or a dedicated software development team based in Delhi NCR for a large-scale Digital Transformation & Cust",
-      "posted_at": "2026-12-10T09:43:36Z",
-      "url": "https://www.freelancer.com/projects/40859685",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40859651,
-      "title": "Party Ticketing Website Development",
-      "summary": "I'm looking to create a comprehensive party ticketing website. The platform's primary purpose is to sell tickets and manage guest entry at the door. Key Features: - Sell tickets for my events - Manage guest entry using a name check list - Collect guest information: name, email, p",
-      "posted_at": "2026-12-10T09:14:45Z",
-      "url": "https://www.freelancer.com/projects/40859651",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40859652,
-      "title": "Party Ticketing Website Development -- 2",
-      "summary": "I'm looking to create a comprehensive party ticketing website. The platform's primary purpose is to sell tickets and manage guest entry at the door. Key Features: - Sell tickets for my events - Manage guest entry using a name check list - Collect guest information: name, email, p",
-      "posted_at": "2026-12-10T09:14:44Z",
-      "url": "https://www.freelancer.com/projects/40859652",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40859598,
-      "title": "Casting Agency Website Development",
-      "summary": "I'm looking for an experienced web developer to create a comprehensive website for our casting talent agency, complete with a linked database. Requirements: - Talent Registration: Allow talent to register and create detailed profiles. - Talent Profiles: Clients can preview our of",
-      "posted_at": "2026-12-10T08:29:00Z",
-      "url": "https://www.freelancer.com/projects/40859598",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40859590,
-      "title": "Fast-Paced Property Listing Video",
-      "summary": "I need a fast-paced social media style property listing video created in After Effects. I will provide property photos, property video clips, and the logo and property details. Please turn these assets into an engaging, polished video with dynamic transitions, clear text overlays",
-      "posted_at": "2026-12-10T08:24:14Z",
-      "url": "https://www.freelancer.com/projects/40859590",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40859537,
-      "title": "Religious Prayer Reminder App",
-      "summary": "I'm looking for a skilled developer to create a religious application focused on daily prayers and reminders. The app will primarily feature prayer times based on the user's location. Key Features: - Accurate prayer times based on user location - Customizable reminder sounds and ",
-      "posted_at": "2026-12-10T07:44:41Z",
-      "url": "https://www.freelancer.com/projects/40859537",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40859538,
-      "title": "Religious Prayer Reminder App -- 2",
-      "summary": "I'm looking for a skilled developer to create a religious application focused on daily prayers and reminders. The app will primarily feature prayer times based on the user's location. Key Features: - Accurate prayer times based on user location - Customizable reminder sounds and ",
-      "posted_at": "2026-12-10T07:44:41Z",
-      "url": "https://www.freelancer.com/projects/40859538",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40856206,
-      "title": "Finance Instagram Motion Graphics Designer",
-      "summary": "**About the Project** We are CK CAPITAL, an equity research and financial advisory firm. We are looking for a skilled freelance video editor to work with us on editing Instagram Reels focused on finance, stock markets, investing and financial education. **Our Working Process** We",
-      "posted_at": "2026-12-10T07:18:45Z",
-      "url": "https://www.freelancer.com/projects/40856206",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40859438,
-      "title": "Designing Tiered Media Consulting Packages for All Business Sizes in Birmingham, AL",
-      "summary": "I am starting a media consulting business in Birmingham, AL and need help developing tiered service packages that appeal to all budgets and business sizes. I want to include both digital and traditional media services, structured by service type and level of support. Ideal freela",
-      "posted_at": "2026-12-10T06:56:11Z",
-      "url": "https://www.freelancer.com/projects/40859438",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40859437,
-      "title": "Logo dan Video Kuliner Profesional",
-      "summary": "Saya membutuhkan pembuatan logo serta pengeditan video untuk bisnis makanan, minuman, atau kuliner. Logo dan video perlu memiliki gaya visual yang elegan dan profesional. Video akan digunakan untuk media sosial seperti TikTok atau Instagram, dengan hasil edit yang menarik, rapi, ",
-      "posted_at": "2026-12-10T06:44:59Z",
-      "url": "https://www.freelancer.com/projects/40859437",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40859086,
-      "title": "Modern Metal Signage Design",
-      "summary": "I'm looking for a skilled designer to create metal signs for my property. The signs should feature a modern and minimalistic design, and include my logo. Requirements: - Front gate sign with logo - Detailed map sign with logo - House signs with logo - All signs should have a powd",
-      "posted_at": "2026-12-10T06:08:00Z",
-      "url": "https://www.freelancer.com/projects/40859086",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40858051,
-      "title": "Professional Highlights Video for Forum",
-      "summary": "I'm seeking a skilled video editor to craft a polished highlights video for the Japan-India DeepTech Forum. The video should be professional and corporate in style, around 1 to 2 minutes long, and suitable for LinkedIn. Key elements to include: - Key speakers and presentations - ",
-      "posted_at": "2026-12-10T05:35:16Z",
-      "url": "https://www.freelancer.com/projects/40858051",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40859267,
-      "title": "Build Modern Youtube Video Downloader Website",
-      "summary": "I need a fast, modern, and user-friendly online video downloader tool similar to SaveFrom.net. Users should be able to paste a video URL into a clear input field, retrieve the available download options, and download their selected file through a simple, smooth interface. The ini",
-      "posted_at": "2026-12-10T04:30:06Z",
-      "url": "https://www.freelancer.com/projects/40859267",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40859164,
-      "title": "Community Matrimony Platform Development -- 2",
-      "summary": "I'm looking to develop a complete matrimony platform tailored for a specific community. The platform should allow users to create profiles, find matches, and communicate through messaging. Key Features: - User Profiles: Detailed profiles with photos and personal information. - Ma",
-      "posted_at": "2026-12-10T02:51:31Z",
-      "url": "https://www.freelancer.com/projects/40859164",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40859163,
-      "title": "Community Matrimony Platform Development",
-      "summary": "I'm looking to develop a complete matrimony platform tailored for a specific community. The platform should allow users to create profiles, find matches, and communicate through messaging. Key Features: - User Profiles: Detailed profiles with photos and personal information. - Ma",
-      "posted_at": "2026-12-10T02:51:31Z",
-      "url": "https://www.freelancer.com/projects/40859163",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40859017,
-      "title": "Luxury Chiropractic Office Signage Design",
-      "summary": "I need premium custom posters, flyers, and/or signage for my luxury chiropractic business, with a strong focus on strengthening our high-end brand image inside the office. The designs should feel polished, elegant, and professional while reflecting the quality of care and luxury ",
-      "posted_at": "2026-12-10T00:24:12Z",
-      "url": "https://www.freelancer.com/projects/40859017",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40858954,
-      "title": "Build WireGuard VPN Android App",
-      "summary": "I need a complete, production-ready Android VPN application built with the ResellerPortal White Label API and WireGuard connectivity. I currently have the ResellerPortal API keys and need the full development process handled, from API integration through final release build prepa",
-      "posted_at": "2026-12-09T23:34:59Z",
-      "url": "https://www.freelancer.com/projects/40858954",
-      "source": "Freelancer",
-      "matches": [
-        "UI UX"
-      ]
-    },
-    {
-      "id": 40858941,
-      "title": "TIKTOK SOCIAL MEDIA MANAGEMENT & CREATIVE CONTENT WANTED",
-      "summary": "TikTok Account Management* - Complete TikTok account management. - Content planning and scheduling. - Captions, hashtags and descriptions. - Regular account monitoring. Professional Video Creation* - Promotional videos. - Product and service showcase videos. - AI-generated creati",
-      "posted_at": "2026-12-09T23:23:06Z",
-      "url": "https://www.freelancer.com/projects/40858941",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40858809,
-      "title": "Twitch & YouTube Channel Branding",
-      "summary": "I'm looking for an experienced designer to help set up and improve my Twitch and YouTube channels. Key areas needed: - Create gaming-themed channel branding (banners, profile images, layout) - Growing followers and video and stream engagement. - Design should be energetic and eng",
-      "posted_at": "2026-12-09T21:01:59Z",
-      "url": "https://www.freelancer.com/projects/40858809",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40858788,
-      "title": "Create Scroll-Stopping Fitness Reels",
-      "summary": "I am an emerging fitness influencer looking for a dedicated, creative, and reliable short-form video editor for a long-term collaboration to grow my Instagram personal brand and organic reach. I shoot my own gym workouts, fitness routines, training sessions, and lifestyle videos ",
-      "posted_at": "2026-12-09T20:42:43Z",
-      "url": "https://www.freelancer.com/projects/40858788",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40858758,
-      "title": "Senior WordPress Engineer | Technical SEO | AI Agent Integration | Complete Website Remediation & Automation",
-      "summary": "PROJECT OVERVIEW Complete ALL 25 sections of our existing WordPress remediation audit and build permanent AI-assisted development and monitoring infrastructure. Primary: https://arbormantreecare.net/ Secondary: https://boiseriversnowremoval.com/ Mandatory attachments: A. Website ",
-      "posted_at": "2026-12-09T20:17:56Z",
-      "url": "https://www.freelancer.com/projects/40858758",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
       ]
     },
     {
@@ -922,28 +1063,6 @@
       ]
     },
     {
-      "id": 40858615,
-      "title": "Social Media Post Design",
-      "summary": "I'm looking for a skilled graphic designer to create engaging social media posts. The primary goal of these posts is to promote our products or services on Instagram and Facebook. Ideal Skills and Experience: - Proficiency in graphic design software (e.g., Adobe Photoshop, Illust",
-      "posted_at": "2026-12-09T17:55:54Z",
-      "url": "https://www.freelancer.com/projects/40858615",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40858458,
-      "title": "LinkedIn Branding for Real Estate Expert",
-      "summary": "I need help managing and improving my LinkedIn presence with a strong understanding of the real estate industry. My main goal is to build my personal reputation as a real estate expert, particularly in selling or leasing properties. I want my profile and content to communicate cr",
-      "posted_at": "2026-12-09T15:55:35Z",
-      "url": "https://www.freelancer.com/projects/40858458",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
       "id": 40858451,
       "title": "Create Engaging Animated Comedy Videos",
       "summary": "3D Animation Video Creator / Cartoon Animator Needed for Comedy Videos We are looking for a talented and creative 3D Animator / Cartoon Video Creator to work on an exciting new video project. Project Description We want to create entertaining, funny and engaging animated comedy v",
@@ -952,61 +1071,6 @@
       "source": "Freelancer",
       "matches": [
         "Blender"
-      ]
-    },
-    {
-      "id": 40858396,
-      "title": "Wellness Retreat PDF Design -- 2",
-      "summary": "I'm seeking a professional designer to create an exceptional PDF for my upcoming wellness retreats. This PDF will serve as a detailed information pack for guests who might book. So it has to be conversion based like person interested after going through the pdf should be like bus",
-      "posted_at": "2026-12-09T15:13:33Z",
-      "url": "https://www.freelancer.com/projects/40858396",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40858395,
-      "title": "Wellness Retreat PDF Design",
-      "summary": "I'm seeking a professional designer to create an exceptional PDF for my upcoming wellness retreats. This PDF will serve as a detailed information pack for guests who might book. So it has to be conversion based like person interested after going through the pdf should be like bus",
-      "posted_at": "2026-12-09T15:13:33Z",
-      "url": "https://www.freelancer.com/projects/40858395",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40858349,
-      "title": "AI Animator for 30 Reels -- 2",
-      "summary": "AI Character Animator & Video Editor for 30 Reels – Fixed-Price Project IMPORTANT – READ BEFORE BIDDING Please read the entire project description carefully before submitting your bid. * Submit only a genuine, binding offer for the complete project of 30 reels, NOT a price per re",
-      "posted_at": "2026-12-09T14:37:03Z",
-      "url": "https://www.freelancer.com/projects/40858349",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40858326,
-      "title": "Social Media Manager & Content Strategist – Healthcare Tech Startup | Organic Growth & Customer Acquisition",
-      "summary": "We are looking for a creative, proactive and experienced Social Media Manager and Content Strategist to develop, launch and manage the social media presence of, an innovative healthcare technology platform operating across Northern Ireland and the Republic of Ireland. The platfor",
-      "posted_at": "2026-12-09T14:16:27Z",
-      "url": "https://www.freelancer.com/projects/40858326",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
-      ]
-    },
-    {
-      "id": 40858291,
-      "title": "Generate Qualified Excavation Leads",
-      "summary": "Facebook & Instagram Lead Generation Specialist – Excavation Company We are Carolina Dozer, an established grading, excavation and land development company serving Northwestern North Carolina. We are looking for an experienced Facebook and Instagram advertising specialist to esta",
-      "posted_at": "2026-12-09T13:43:43Z",
-      "url": "https://www.freelancer.com/projects/40858291",
-      "source": "Freelancer",
-      "matches": [
-        "branding"
       ]
     },
     {
@@ -1043,77 +1107,11 @@
       ]
     },
     {
-      "id": 40856903,
-      "title": "3D Character Model Creation for Modding",
-      "summary": "I'm looking for an experienced 3D artist to create a character model based on existing 2D art. This model will be used for modding Marvel's Midnight Suns. Requirements: - Convert existing character design art into a 3D model - Ensure model is compatible with Marvel's Midnight Sun",
-      "posted_at": "2026-12-08T18:49:01Z",
-      "url": "https://www.freelancer.com/projects/40856903",
-      "source": "Freelancer",
-      "matches": [
-        "Blender"
-      ]
-    },
-    {
-      "id": 40856897,
-      "title": "Build a Cinematic 3D Solar Website",
-      "summary": "I need to rebuild tnsolarsolution.com from a static site into a modern, high-performance 3D website for TN Solar Solution, a rooftop solar company in Tamil Nadu. The experience should feel polished and engaging, inspired by leading solar brands such as Sigenergy or Tesla Energy, ",
-      "posted_at": "2026-12-08T18:35:59Z",
-      "url": "https://www.freelancer.com/projects/40856897",
-      "source": "Freelancer",
-      "matches": [
-        "Blender"
-      ]
-    },
-    {
-      "id": 40856130,
-      "title": "Video Editor for Business Storytelling",
-      "summary": "**Freelance Video Editor (Motion Graphics & Animation) – Sejcurates** **About Sejcurates** Sejcurates (@sejcurates) is a business storytelling brand on Instagram and YouTube. We cover Indian manufacturing, D2C brands, consumer trends and marketing strategy through factory visits,",
-      "posted_at": "2026-12-08T09:00:10Z",
-      "url": "https://www.freelancer.com/projects/40856130",
-      "source": "Freelancer",
-      "matches": [
-        "Blender"
-      ]
-    },
-    {
-      "id": 40855739,
-      "title": "3D Character Artist and Rigger (Blender) with AI tools and scene creation",
-      "summary": "3D Character Artist and Rigger (Blender) Type: Freelance or contract, project-based Location: Remote Reports to: Project lead or art director Overview We're looking for a 3D artist to create a fully rigged, animation-ready character in Blender. The character can be a human, anima",
-      "posted_at": "2026-12-08T04:44:43Z",
-      "url": "https://www.freelancer.com/projects/40855739",
-      "source": "Freelancer",
-      "matches": [
-        "Blender"
-      ]
-    },
-    {
-      "id": 40855358,
-      "title": "Complete STL Flower Base (Blender)",
-      "summary": "I need the bottom of an attached flower STL completed so the rose can sit correctly over the bowl held by the fox statue. Please design the underside to attach using the existing three 3 mm magnet holes only. It also needs to accommodate a single small LED in the center. Create a",
-      "posted_at": "2026-12-07T22:53:21Z",
-      "url": "https://www.freelancer.com/projects/40855358",
-      "source": "Freelancer",
-      "matches": [
-        "Blender"
-      ]
-    },
-    {
-      "id": 40855341,
-      "title": "Realistic 3D Character Animation",
-      "summary": "The project centers on bringing a single, fully-developed 3D character to life for a Film/TV scene that relies on believable dialogue and nuanced emotional beats. I need smooth, realistic body mechanics, accurate lip-sync, and expressive facial animation that can hold up in close",
-      "posted_at": "2026-12-07T22:34:16Z",
-      "url": "https://www.freelancer.com/projects/40855341",
-      "source": "Freelancer",
-      "matches": [
-        "Blender"
-      ]
-    },
-    {
-      "id": 40854327,
-      "title": "Create Matching 3D Character Fists",
-      "summary": "I need two closed-fist 3D hand models for a game or animation character. The fists must match my existing character model exactly in style, proportions, topology, and overall visual quality. Please deliver the finished 3D fist models in a format suitable for integration with the ",
-      "posted_at": "2026-12-07T09:01:51Z",
-      "url": "https://www.freelancer.com/projects/40854327",
+      "id": 40857072,
+      "title": "Remodel Decorative Tray in Blender",
+      "summary": "# Professional 3D Remodelling of a Decorative Tray – Clean Topology and Fully Editable Blender File ## Project Description I am looking for an experienced 3D modeller to professionally remodel an existing STL model of a decorative tray. The model consists of a tray shaped like on",
+      "posted_at": "2026-12-08T21:38:15Z",
+      "url": "https://www.freelancer.com/projects/40857072",
       "source": "Freelancer",
       "matches": [
         "Blender"
